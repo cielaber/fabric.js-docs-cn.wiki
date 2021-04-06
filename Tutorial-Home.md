@@ -1,7 +1,3 @@
-# Tutorial Home
-
-
-
 ## General Support(普通帮助)
 
 - [Fabric Gotchas](http://fabricjs.com/fabric-gotchas)/[Fabric 缺陷](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/FabricJS%20gotchas%20.md)-使用Fabric.js时最常见的问题的答案
