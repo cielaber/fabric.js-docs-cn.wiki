@@ -401,6 +401,6 @@ URI编码：
 
 让我们仔细看看发生了什么。在fabric.nodeCanvas上，公开了JSDOM所需的节点画布库，以将node-canvas library与HTMLCanvas Api接口连接起来。对于我们要使用的每个字体文件，我们需要通过传递字体文件路径和指定字体属性的对象来向`fabric.nodeCanvas.registerFont()`注册该文件。请记住，这必须在创建Canvas本身之前发生。 
 
-现在，我们可以通过将`fabric.Text`对象的fontFamily属性设置为字体名称来使用我们的字体。结合fontWeight和fontStyle属性，我们可以应用添加的字体。有关这些属性的更多信息，请参见[第2部分（文本）](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js.%20Part%202.md/#text)。 请注意，该示例显示了在创建新的文本对象时如何使用自定义字体，但这也适用于通过JSON加载的文本对象。 
+现在，我们可以通过将`fabric.Text`对象的fontFamily属性设置为字体名称来使用我们的字体。结合fontWeight和fontStyle属性，我们可以应用添加的字体。有关这些属性的更多信息，请参见[第2部分（文本）](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC2%E9%83%A8%E5%88%86/#text)。 请注意，该示例显示了在创建新的文本对象时如何使用自定义字体，但这也适用于通过JSON加载的文本对象。 
 
 因此，这使我们结束了有关Fabric的4部分系列的结尾。希望您现在已经掌握了足够的知识，可以创建有趣，酷，有用，有趣，具有挑战性，令人兴奋的东西！
