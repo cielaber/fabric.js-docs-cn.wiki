@@ -1,4 +1,4 @@
-在本系列的[第一部分中](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js:%20Part%201.md)，我们只是开始熟悉Fabric.js。我们研究了使用Fabric的原因，对象模型和对象层次结构，Fabric中可用的不同种类的实体-简单的形状，图像和复杂的路径。我们还学习了如何对画布上的Fabric对象执行简单的操作。 
+在本系列的[第一部分中](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC1%E9%83%A8%E5%88%86)，我们只是开始熟悉Fabric.js。我们研究了使用Fabric的原因，对象模型和对象层次结构，Fabric中可用的不同种类的实体-简单的形状，图像和复杂的路径。我们还学习了如何对画布上的Fabric对象执行简单的操作。 
 
 既然大多数基本知识都结束了，那么让我们开始一些有趣的事情吧！
 
@@ -800,7 +800,7 @@ export default {
 
 查看此[events demo](http://fabricjs.com/events) ，以对Fabric的事件系统进行更广泛的探索。
 
-阅读 [Part 3](http://fabricjs.com/fabric-intro-part-3)/[第三部分](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js.%20Part%203.md).
+阅读 [Part 3](http://fabricjs.com/fabric-intro-part-3)/[第三部分](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC3%E9%83%A8%E5%88%86).
 
 #### 常用属性
 
