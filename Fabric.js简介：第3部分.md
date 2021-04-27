@@ -1,4 +1,4 @@
-我们已经覆盖了大多数的基本知识在[第一](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js:%20Part%201.md)和[第二](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js.%20Part%202.md)这一系列的组成部分。让我们继续使用更高级的stuf！
+我们已经覆盖了大多数的基本知识在[第一](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC1%E9%83%A8%E5%88%86)和[第二](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC2%E9%83%A8%E5%88%86)这一系列的组成部分。让我们继续使用更高级的stuf！
 
 ### Groups(组合)
 
