@@ -651,4 +651,4 @@ canvas.add(path.set({ left: 100, top: 200 }));
 
 希望您喜欢。
 
-阅读[Part 2](http://fabricjs.com/fabric-intro-part-2)/[第二部分](https://github.com/eternitywith/fabric.js-docs-cn/blob/master/Tutorial/Introduction%20to%20Fabric.js.%20Part%202.md)。
+阅读[Part 2](http://fabricjs.com/fabric-intro-part-2)/[第二部分](https://github.com/eternitywith/fabric.js-docs-cn/wiki/Fabric.js%E7%AE%80%E4%BB%8B%EF%BC%9A%E7%AC%AC2%E9%83%A8%E5%88%86)。
