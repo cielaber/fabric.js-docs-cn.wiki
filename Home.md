@@ -8,7 +8,7 @@
 
 3、本系列代码使用vue语法，每篇文章的第一个代码片段会有标签和样式部分，其他代码无特殊情况只放部分mounted(){}中的代码或与上文没有重复的核心代码。
 
-4、本wiki内容最为详细，可能因网速图片无法加载，刷新即可，或参考：[GitHub](https://github.com/eternitywith/fabric.js-docs-cn)、[Gitee](https://gitee.com/eternitywith/fabric.js-docs-cn)、[CSDN](https://blog.csdn.net/qq_43759079/article/details/115356559)
+4、本wiki内容最为详细，可能因网速图片无法加载，刷新即可，或参考：[GitHub](https://github.com/eternitywith/fabric.js-docs-cn)、[Gitee](https://gitee.com/eternitywith/fabric.js-docs-cn)、[CSDN](https://blog.csdn.net/qq_43759079/article/details/115356559)、[个人博客](https://www.eternitywith.xyz/posts/6882.html)
 
 ## Vue中使用fabric.js
 
